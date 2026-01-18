@@ -1,0 +1,184 @@
+{
+    "StackResources": [
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "InternetGateway",
+            "PhysicalResourceId": "igw-05c8a315837091942",
+            "ResourceType": "AWS::EC2::InternetGateway",
+            "Timestamp": "2025-12-31T03:36:57.743000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "NATGateway",
+            "PhysicalResourceId": "nat-05eeef8578044cc18",
+            "ResourceType": "AWS::EC2::NatGateway",
+            "Timestamp": "2025-12-31T03:39:04.368000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "NATGatewayEIP",
+            "PhysicalResourceId": "50.19.53.33",
+            "ResourceType": "AWS::EC2::EIP",
+            "Timestamp": "2025-12-31T03:36:58.374000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PrivateRoute1",
+            "PhysicalResourceId": "rtb-07005c9e7924209e2|0.0.0.0/0",
+            "ResourceType": "AWS::EC2::Route",
+            "Timestamp": "2025-12-31T03:39:06.806000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PrivateRouteTable",
+            "PhysicalResourceId": "rtb-07005c9e7924209e2",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-12-31T03:37:06.175000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PrivateSubnet1",
+            "PhysicalResourceId": "subnet-00ac9794bde2a41ec",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-12-31T03:36:58.332000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PrivateSubnet1RouteTableAssociation",
+            "PhysicalResourceId": "rtbassoc-0204eabe4a63ade8b",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-12-31T03:37:00.722000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PrivateSubnet2",
+            "PhysicalResourceId": "subnet-0049be8c5a1012dbc",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-12-31T03:36:58.386000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PrivateSubnet2RouteTableAssociation",
+            "PhysicalResourceId": "rtbassoc-0d9d1ffa05c18e3be",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-12-31T03:37:00.844000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PublicRoute",
+            "PhysicalResourceId": "rtb-0b8202a1adaa0338c|0.0.0.0/0",
+            "ResourceType": "AWS::EC2::Route",
+            "Timestamp": "2025-12-31T03:37:08.700000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PublicRouteTable",
+            "PhysicalResourceId": "rtb-0b8202a1adaa0338c",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2025-12-31T03:37:06.115000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PublicSubnet",
+            "PhysicalResourceId": "subnet-0922ce310e3ec89cb",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2025-12-31T03:37:01.891000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "PublicSubnetRouteTableAssociation",
+            "PhysicalResourceId": "rtbassoc-04d2ac9e75040f060",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2025-12-31T03:37:04.275000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "VPC",
+            "PhysicalResourceId": "vpc-0a1273f131cf9e3f2",
+            "ResourceType": "AWS::EC2::VPC",
+            "Timestamp": "2025-12-31T03:36:53.749000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "ecs-datastores",
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/ecs-datastores/e5e67af0-e5f9-11f0-8426-0ea73ae56e41",
+            "LogicalResourceId": "VPCGatewayAttachment",
+            "PhysicalResourceId": "IGW|vpc-0a1273f131cf9e3f2",
+            "ResourceType": "AWS::EC2::VPCGatewayAttachment",
+            "Timestamp": "2025-12-31T03:36:57.041000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        }
+    ]
+}

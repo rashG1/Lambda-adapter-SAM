@@ -1,0 +1,23 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+
+Resources:
+  WebFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      ImageUri: 343218189535.dkr.ecr.us-east-1.amazonaws.com/rashmika/assignment:latest
+      Timeout: 30
+      MemorySize: 640
+      VpcConfig:
+        SubnetIds:
+          - !ImportValue PrivateSubnet1Id
+          - !ImportValue PrivateSubnet2Id
+        SecurityGroupIds:
+          - !ImportValue TaskSecurityGroupId
+      Events:
+        Api:
+          Type: HttpApi
+          Properties:
+            Path: /{proxy+}
+            Method: ANY

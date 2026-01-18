@@ -10,5 +10,10 @@ redisClient.on("error", (err) => console.error("Redis Error:", err));
 
 connectDatabase();
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8080;
+
+app.get("/health", (req, res) => {
+  res.send("API is running.");
+});
+
 app.listen(PORT, () => console.log(`Server running ${PORT}`));

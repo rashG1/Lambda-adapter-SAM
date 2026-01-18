@@ -1,0 +1,29 @@
+{
+    "Stacks": [
+        {
+            "StackId": "arn:aws:cloudformation:us-east-1:343218189535:stack/sam-r/ce2a0ab0-e696-11f0-b588-0e978bb3aec5",
+            "StackName": "sam-r",
+            "CreationTime": "2025-12-31T22:19:42.823000+00:00",
+            "DeletionTime": "2025-12-31T22:26:50.934000+00:00",
+            "LastUpdatedTime": "2025-12-31T22:19:52.323000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "DELETE_IN_PROGRESS",
+            "DisableRollback": true,
+            "NotificationARNs": [],
+            "Capabilities": [
+                "CAPABILITY_NAMED_IAM"
+            ],
+            "Tags": [],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            },
+            "LastOperations": [
+                {
+                    "OperationType": "DELETE_STACK",
+                    "OperationId": "cbdc5953-ad17-41fe-9186-c6239d11649f"
+                }
+            ]
+        }
+    ]
+}
